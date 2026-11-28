@@ -1,7 +1,7 @@
 # 🏛️ Shop Building Rules
 
 Violations may result in warnings, forced edits, or shop removal. \
-Unnecessarily high builds are not allowed.
+**Build height: shops may be no more than 30 blocks tall.**
 
 ***
 

@@ -67,6 +67,7 @@ Trusted assistants who handle the daily operations and maintenance.
 The core members who live in and support the settlement.
 
 * Contribution: Deposit Tribute.
+* Access: Build, farm and open chests in the town's normal claims.
 * Personal: Claim and manage personal building plots.
 * Social: Access the private Town Chat channel.
 * Travel: Teleport to the town spawn.
@@ -177,7 +178,7 @@ Every reward unlocks automatically, and your town is told the moment it does. Se
 | 5 | Mayor Tag | Official "Mayor" tag for the leader. |
 | 6 | Profession: Miner | Haste. |
 | 9 | Profession: Redstoner | Night Vision. |
-| 10 | Enhanced Town Tag | A gradient tag with a second color. |
+| 10 | Enhanced Town Tag | A gradient tag with up to 3 colors. See Town Tags below. |
 | 10 | Co-Mayor Tag | Official "Co-Mayor" tag. |
 | 12 | Profession: Builder | Jump Boost. |
 | 15 | Enhanced Mayor & Co-Mayor Tags | Prestigious gradient Mayor and Co-Mayor tags. |
@@ -205,9 +206,32 @@ Every reward unlocks automatically, and your town is told the moment it does. Se
 
 #### 🏷️ Town Tags
 
-* A town tag is 2 to 5 capital letters or numbers, and every town's tag is different.
+* A town tag is 2 to 15 letters or numbers, kept exactly as you type it (Eden or ROSE).
+* Every town's tag is different. Capitals don't make it a new one, so Eden and EDEN count as the same tag.
+* The Mayor and Co-Mayors make it with `/town tag create <TAG>` (level 5). Use the same command to change it.
 * Once your town has a tag, every member can wear it from `/tags`. It shows in your town color.
-* Members who leave the town lose the tag.
+* Members who leave the town lose the tag. If the town is disbanded, the tag is removed and free for others.
+
+**Gradient tags (level 10)**
+
+* `/town tag gradient <#color>` — Fades from your town color into the color you type.
+* `/town tag gradient <#color> <#color> <#color>` — Fades through 2 or 3 colors of your choice.
+* `/town tag gradient <pasted gradient>` — Paste a gradient from a gradient generator. Its letters become your tag.
+* `/town tag gradient off` — Back to one color.
+
+A pasted gradient looks like this:
+
+```
+/town tag gradient &#FFD000&l&oR&#EE6F12&l&oo&#DD2B24&l&os&#C63C80&l&oe
+```
+
+* Use 3 colors at most. Gradients with more colors are refused.
+* Bold (`&l`) and italic (`&o`) are kept. Other codes are refused.
+* You can use single spaces between words. They count toward the 15 characters.
+
+{% hint style="info" %}
+2 and 3 color gradients, pasted gradients and spaces in tags arrive with the next server update. Until then, use one color.
+{% endhint %}
 
 #### ⚒️ Professions
 
@@ -234,6 +258,12 @@ The Mayor and Co-Mayors can give each member one profession. Each profession can
 * `/town profession` — See every profession and who holds it.
 * `/town profession set <player> <profession>` — Give a member a profession.
 * `/town profession clear <player>` — Take a profession away.
+
+{% hint style="warning" %}
+**One week between changes:** after a member gets a profession, they can't get a different one for 7 days, even if they join another town.
+{% endhint %}
+
+Professions and the leader bonus don't work in the events world.
 
 **Leader bonus:** the Mayor and Co-Mayors also get Haste.
 
@@ -265,10 +295,12 @@ Every year on the day your town was founded, your town gets a message and firewo
 
 Every claim can be one of these types:
 
-* **Normal claim:** Trustees and above can build. Residents can use doors and buttons.
+* **Normal claim:** Every member can build, farm, use doors and open chests. No promotion needed.
 * **Farm** (`/town farm`): Residents can farm, use doors and buttons, open chests and hit mobs.
 * **Plot** (`/town plot`): A personal plot. Residents can claim one with `/town plot claim`, and add others with `/town plot add <player>`. Plot members can do everything in their plot, even if they're from another town.
 * **Ally claim** (`/town allyclaim`): A shared storehouse. Members of your town and of your allied towns can build, farm, use doors and open chests there. Both towns must have set each other as allies. Choose which allies can use it with `/town allyclaim add <town>` and `/town allyclaim remove <town>`.
+
+**Pistons:** they work inside your town claims, as long as everything they move stays in your town's land.
 
 {% hint style="info" %}
 **Town Rules:** the Mayor and Co-Mayors can open `/town rules` to choose what visitors can do in your claims, farms and plots: build, farm, interact, open containers, mob spawning, fire, PvP, explosions and mob griefing.
@@ -305,7 +337,8 @@ Every claim can be one of these types:
 | /town level | Pay Tribute to level up the town and unlock bonuses. |
 | /town rewards | See every level reward. |
 | /town deposit \<amount\|all> | Deposit diamonds as Tribute (same as `/td`). |
-| /town tag create \<TAG> / clear | Create or remove your town tag. |
+| /town tag create \<TAG> / clear | Create, change or remove your town tag. |
+| /town tag gradient \<colors\|off> | Give your town tag up to 3 colors (level 10). |
 | /town profession | See and give out professions. |
 | /town welcome \<text\|clear> | A message every new member gets when they join. |
 | /town setwarp / warp / warps / delwarp | Manage and use town warps (level 25). |

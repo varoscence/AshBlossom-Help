@@ -4,20 +4,53 @@ Survive 5 minutes of chaos! A new disaster hits every 30 seconds, and anyone sti
 
 ***
 
-### 🎮 How it works
+### 🚀 How to join
 
-* Players join a queue. The round starts once enough players are in.
-* A new disaster arrives **every 30 seconds**. Up to 3 can run at once. When a new one arrives, the oldest one ends.
-* The **sidebar** shows the time left, how many players are alive, when the next disaster hits and which disasters are active. It also lists everyone alive with their hearts, lowest first. Sneak to see more of the list.
-* If you die, you watch the rest of the round as a spectator.
+{% hint style="success" %}
+Disaster is open during certain periods and closed at other times. While it's open, you can join anytime!
+{% endhint %}
+
+* Type **`/disaster join`** from anywhere. You're sent to the waiting area above the arena.
+* The countdown starts once enough players are in. It gets shorter when the arena fills up (16 players).
+* If a round is already running, you wait in line and are brought into the next one automatically.
+* Staff also host **Disaster events** for up to 60 players. Click the invite in chat to join.
+
+{% hint style="info" %}
+Waiting in line during a running round arrives with the next server update. Until then, join again when the round ends.
+{% endhint %}
+
+### ⌨️ Commands
+
+| Command | What it does |
+| --- | --- |
+| `/disaster join` | Join the queue. |
+| `/disaster leave` | Leave the queue or the round at any time. |
+| `/disaster list` | See if Disaster is open and how the current round is going. |
+| `/disaster stats [player]` | Your survivals, games and deaths. |
+| `/disaster top [wins/solo/games/deaths]` | The leaderboard. |
+
+### 🎮 How a round works
+
+1. The round lasts **5 minutes**. The first disaster hits after 10 seconds.
+2. A new disaster arrives **every 30 seconds**. Up to 3 run at once. When a new one arrives, the oldest one ends.
+3. Food doesn't heal you. Bandages do.
+4. If you die or fall off the map, you watch the rest of the round as a spectator.
 
 ### 🏆 How to win
 
-Survive until the timer runs out. If you're the **last one standing**, you win early.
+Survive until the timer runs out. Everyone still alive wins.
+
+If you're the **last one standing**, you win early and it counts as a **solo win** on the leaderboard.
+
+### 📊 The sidebar
+
+The sidebar shows the time left, how many players are alive, when the next disaster hits and which disasters are active.
+
+Below that is everyone still alive with their hearts, lowest first. In a big round, hold **sneak** to flip through the rest of the list.
 
 ### 🎁 Powerups
 
-Look for light beams with a floating name. You can see them through walls.
+New powerups appear every 30 seconds. Look for light beams with a floating name. You can see them through walls.
 
 * **Throwing TNT**
 * **Leap Feather**
@@ -51,6 +84,13 @@ Look for light beams with a floating name. You can see them through walls.
 | Vampire | A player becomes a red-glowing vampire with a deadly gold sword. Disasters can't hurt them, but you can. |
 | Nuke | Get off the yellow zone before it goes off, then stay out of the glowing green crater. |
 
-{% hint style="success" %}
-You can punch out fire on the ground. High ground beats Flood, roofs beat Acid Rain and Solar Flare, and standing still loses to Fragile Ground.
+### 💡 Survival tips
+
+* High ground beats Flood. Roofs beat Acid Rain and Solar Flare.
+* Keep moving on Fragile Ground and Floor is Lava.
+* You can punch out fire on the ground.
+* Save a Bandage for when your hearts get low.
+
+{% hint style="warning" %}
+Your survival inventory stays safe. You play with an empty inventory and get your own items back when you leave. Commands like `/spawn` don't work during a round, so use `/disaster leave`.
 {% endhint %}

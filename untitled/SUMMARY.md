@@ -35,6 +35,7 @@
   * [🏁 AshKart Races](events/ashkart.md)
   * [🦆 Duck Hunt](events/duck-hunt.md)
   * [🌪️ Disaster](events/disaster.md)
+  * [🏗️ Build Contest](events/build-contest.md)
   * [🚦 Greenlight](events/greenlight.md)
   * [🔍 Scavenge Hunt](events/scavenge-hunt.md)
   * [💬 Chat Games](events/chat-games.md)

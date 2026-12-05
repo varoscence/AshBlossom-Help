@@ -24,7 +24,6 @@ Need someone gone immediately but don't want a permanent ban? Use the kick comma
 
 * Command: `/kickfromclaim [player]`
 * Aliases: `kfc`, `kickfc`
-* Permission: `bfc.kick`
 * Effect: Teleports the player outside your claim boundaries instantly.
 
 ***

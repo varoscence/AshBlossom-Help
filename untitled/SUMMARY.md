@@ -36,6 +36,7 @@
   * [🦆 Duck Hunt](events/duck-hunt.md)
   * [🌪️ Disaster](events/disaster.md)
   * [🏗️ Build Contest](events/build-contest.md)
+  * [🎨 Painting](events/painting.md)
   * [🚦 Greenlight](events/greenlight.md)
   * [🔍 Scavenge Hunt](events/scavenge-hunt.md)
   * [💬 Chat Games](events/chat-games.md)

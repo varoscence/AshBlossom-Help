@@ -29,7 +29,8 @@ Missed the start? Type **`/paint join`** while a game is running and you're put 
 
 * Paint from the canvas floor **up**. You can't dig below the floor.
 * You can only change your own team's canvas, never the other team's.
-* The creative menu only gives you **blocks and maps**. Tools, weapons, armor, food, spawn eggs and other items give nothing.
+* The creative menu only gives you **normal building blocks and maps**. Tools, weapons, armor, food, spawn eggs and other items give nothing.
+* Special blocks you can't get in survival are blocked too: spawners, vaults, creaking hearts, end portal frames, reinforced deepslate, heads, turtle and sniffer eggs, and similar.
 * No dropping items, opening chests, throwing things, hitting anything, or placing chests, signs, item frames or armor stands.
 * Lava, fire, TNT and similar items don't work while painting.
 

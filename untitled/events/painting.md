@@ -38,10 +38,6 @@ Missed the start? Type **`/paint join`** while a game is running and you're put 
 * Step out of your canvas in any way (walking, flying, teleporting, logging off) and your inventory is cleared and you're back in survival straight away.
 * Walk back in and you're painting again, or type **`/paint join`** to go straight back.
 
-{% hint style="warning" %}
-Don't bring items you want to keep. Your inventory in the events area is cleared when you start painting and whenever you leave your canvas.
-{% endhint %}
-
 ### 🏆 Winners
 
 Staff judge the paintings after the game ends, and the winners are announced on Discord and in game. The prizes are announced with each contest.

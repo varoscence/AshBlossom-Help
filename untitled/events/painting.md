@@ -33,6 +33,7 @@ Missed the start? Type **`/paint join`** while a game is running and you're put 
 * Special blocks you can't get in survival are blocked too: spawners, vaults, creaking hearts, end portal frames, reinforced deepslate, heads, turtle and sniffer eggs, and similar.
 * No dropping items, opening chests, throwing things, hitting anything, or placing chests, signs, item frames or armor stands.
 * Lava, fire, TNT and similar items don't work while painting.
+* While you're on a team you can't pick up items or break anything around the painting arena, only paint your own canvas.
 
 ### 🚪 Leaving your canvas
 

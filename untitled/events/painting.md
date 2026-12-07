@@ -20,6 +20,8 @@ Missed the start? Type **`/paint join`** while a game is running and you're put 
 | `/paint join` | Join the lobby, or jump into a running game. Also takes you back to your canvas if you walked out. |
 | `/paint leave` | Leave the game. You're sent to Spawn. |
 
+While you're in the Painting lobby or on a team you can't join Disaster, Greenlight or Duck Hunt. Type **`/paint leave`** first.
+
 ### 🖥️ On your screen
 
 * The panel on the right shows your **team's name** and **all your teammates** (online players in pink, offline in gray).

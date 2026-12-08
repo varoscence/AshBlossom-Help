@@ -21,17 +21,17 @@ To start protecting your territory, you need to mark your boundaries.
 
 ***
 
-#### 🔑 Managing Permissions
+#### 🔑 Managing Access
 
 You can choose exactly who can interact with your land using our trust levels:
 
-| Command                    | Permission Level                                                                                  |
+| Command                    | Access Level                                                                                      |
 | -------------------------- | ------------------------------------------------------------------------------------------------- |
 | /trust \<player>           | Full Access: Player can build, break, and open everything.                                        |
 | /containertrust \<player>  | Chests & Animals: Player can open chests and use buttons/levers.                                  |
 | /accesstrust \<player>     | Entry Only: Player can use doors, beds, and pressure plates.                                      |
 | /permissiontrust \<player> | Manager: Player can trust and untrust others. Together with /trust, they have full control.       |
-| /untrust \<player>         | Remove: Revokes all permissions from that player.                                                 |
+| /untrust \<player>         | Remove: Removes all access from that player.                                                      |
 
 ***
 

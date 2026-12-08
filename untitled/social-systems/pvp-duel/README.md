@@ -30,7 +30,7 @@ All duel commands are grouped under `/duel`.
 | `/duel arrange <kit> [reset]`      | Personally reorder an official kit's item slots.                                                |
 | `/duel stats [player]`             | View win/loss record, streak, and per-kit wins.                                                 |
 | `/duel top`                        | View the server's duel win leaderboard.                                                         |
-| `/duel help`                       | List every duel command you have permission to use.                                             |
+| `/duel help`                       | List every duel command you can use.                                                             |
 
 ***
 

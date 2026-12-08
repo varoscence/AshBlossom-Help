@@ -41,7 +41,7 @@
 * /containertrust \<player> — Let a player open chests and use buttons and levers.
 * /accesstrust \<player> — Let a player use doors, beds and pressure plates.
 * /permissiontrust \<player> — Let a player trust and untrust others. Together with /trust, they have full control of the claim.
-* /untrust \<player> — Remove all of a player's permissions.
+* /untrust \<player> — Remove all of a player's access.
 
 #### 🌀 Player Warps
 

@@ -44,7 +44,7 @@ Once your town is established, use these commands to manage your population:
 
 ***
 
-### 👑 Town Roles & Permissions
+### 👑 Town Roles
 
 #### Mayor & Co-Mayor (Town Leaders)
 

@@ -21,7 +21,7 @@ Access to the Art World is Open!
 
 Every artist is assigned a pre-defined, admin-protected workspace.
 
-* Foundation: Plots are set on a flat obsidian/bedrock floor—no more clearing land.
+* Foundation: Plots are set on a flat baseline over bedrock. No more clearing land.
 * Security: Your work is 100% safe from griefing and overlapping builds.
 * Collaboration: Plot owners can add up to two helpers to assist with construction.
 * Size: Each plot is exactly one map (128 x 128), so one map shows your whole art.
@@ -90,7 +90,7 @@ You don't need to be an artist to appreciate the work!
 
 | Survival World                                                          | Map Art World                                                                 |
 | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| Natural & Wild: No more massive obsidian grids or "scarred" landscapes. | Optimized for Art: Flat, clean, and perfectly sized for maps. + Obsidian base |
+| Natural & Wild: No more massive obsidian grids or "scarred" landscapes. | Optimized for Art: Flat, clean, and perfectly sized for maps, on a baseline over bedrock. |
 | Performance: Reduced lag by moving entity-heavy art elsewhere.          | Showcased: Your work is featured in a dedicated digital gallery.              |
 | Organic Growth: Pure survival builds only.                              | Creative Freedom: Build as big as you want without ruining the view.          |
 
@@ -98,7 +98,11 @@ You don't need to be an artist to appreciate the work!
 
 ***
 
-We recommend this tool for mapart:\
-[https://rebane2001.com/mapartcraft/](https://rebane2001.com/mapartcraft/)\
-<br>
+#### 🖌️ Plan Your Art in the Map Art Studio
+
+Turn any picture into map art, get the full material list and download a Litematica file to build from, with our own [**Map Art Studio**](https://mapart.ashblossom.com/).
+
+{% content-ref url="map-art-studio.md" %}
+[map-art-studio.md](map-art-studio.md)
+{% endcontent-ref %}
 

@@ -14,6 +14,7 @@
 * [🗺️ SMP Maps](smp-maps/README.md)
   * [🗺️ Live Server Maps](smp-maps/live-server-maps.md)
   * [🎨 The Map Art Gallery World](smp-maps/the-map-art-gallery-world.md)
+  * [🖌️ Map Art Studio](smp-maps/map-art-studio.md)
   * [⛏️ Resource Worlds](smp-maps/resource-worlds.md)
 * [🐬 Zoralis Market](zoralis-market/README.md)
   * [🏛️ Shop Building Rules](zoralis-market/shop-building-rules.md)

@@ -81,9 +81,6 @@ You don't need to be an artist to appreciate the work!
 * Restrictions: Visitors can explore freely but cannot break or place blocks.
 
 
-
-### 👉 Staff approval REQUIRED before selling
-
 ***
 
 #### ⚖️ Why the Change?

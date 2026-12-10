@@ -8,7 +8,7 @@ hidden: true
 **This page fills the cards on staff.ashblossom.com.** Changes show on the site within about 2 minutes.
 
 * **## Founders / Moderators / Helpers** are the groups. **### Name** is one card, in the order shown.
-* Under each name: **Minecraft name** (for the 3D figure), **Animal** (fox, turtle, bunny, cat, bee, mushroom, blossom, sunflower, bigflower, ursulita, frog or fairy), optionally **Skin id** and **Button**.
+* Under each name: **Minecraft name** (for the 3D figure), **Animal** (fox, turtle, bunny, cat, bee, mushroom, blossom, sunflower, bigflower, ursulita, frog, fairy or cow; the cow comes with a little fairy), optionally **Skin id** and **Button**.
 * Every paragraph after that is the bio. Use plain text without quote marks, and the curly apostrophe ’.
 {% endhint %}
 
@@ -92,4 +92,4 @@ I’m super open to meeting new people and absolutely love the community surroun
 ### Liza
 
 * Minecraft name: Liza21
-* Animal: fairy
+* Animal: cow

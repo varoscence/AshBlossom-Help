@@ -13,18 +13,16 @@ Disaster is open during certain periods and closed at other times. While it's op
 * Type **`/disaster join`** from anywhere. You're sent to the waiting area above the arena.
 * The countdown starts once enough players are in. It gets shorter when the arena fills up (16 players).
 * If a round is already running, you wait in line and are brought into the next one automatically.
+* Want to keep playing? Click **\[AUTO JOIN]** next to **\[PLAY AGAIN]** when a round ends, or type **`/disaster autojoin`**. You're put back in line after every round until you click **\[LEAVE]** or type **`/disaster leave`**.
 * Staff also host **Disaster events** for up to 60 players. Click the invite in chat to join.
-
-{% hint style="info" %}
-Waiting in line during a running round arrives with the next server update. Until then, join again when the round ends.
-{% endhint %}
 
 ### ⌨️ Commands
 
 | Command | What it does |
 | --- | --- |
 | `/disaster join` | Join the queue. |
-| `/disaster leave` | Leave the queue or the round at any time. |
+| `/disaster autojoin` | Keep playing round after round until you leave. |
+| `/disaster leave` | Leave the queue or the round at any time. Also turns auto join off. |
 | `/disaster list` | See if Disaster is open and how the current round is going. |
 | `/disaster stats [player]` | Your survivals, games and deaths. |
 | `/disaster top [wins/solo/games/deaths]` | The leaderboard. |
@@ -46,7 +44,7 @@ If you're the **last one standing**, you win early and it counts as a **solo win
 
 The sidebar shows the time left, how many players are alive, when the next disaster hits and which disasters are active.
 
-Below that is everyone still alive with their hearts, lowest first. In a big round, hold **sneak** to flip through the rest of the list.
+Below that is everyone still alive with their hearts, lowest first, two per line. In a big round the list flips to the next page by itself every few seconds.
 
 ### 🎁 Powerups
 

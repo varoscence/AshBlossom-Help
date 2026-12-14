@@ -6,15 +6,17 @@ Get your own plot, build something amazing in creative mode, and compete for the
 
 ### 🎮 How it works
 
-When a Build Contest is announced, staff give every builder their own plot. The contest then runs in three stages:
+When a Build Contest is announced, every builder gets their own plot. The contest then runs in three stages:
 
 1. **Opening:** the plot area opens so you can find your plot and plan. You can't build yet.
 2. **Building:** you get creative mode and can build inside your own plot. A timer on your screen shows how much time is left (usually 48 hours).
 3. **Closed:** when the timer runs out, building stops, everyone in the plot area is sent to Spawn and the area closes. Your build stays exactly as you left it so it can be judged.
 
-### 🧭 Getting to your plot
+### 🧭 Getting your plot
 
-* Talk to **Buildplot**, the NPC in the events area, and you'll be taken straight to your plot. It only works while the contest is open.
+* Talk to **Buildplot**, the NPC in the events area. If you don't have a plot yet, you get the first free one and are taken straight there. If you already have one, you're taken back to it. It only works while the contest is open.
+* You can have one plot per contest. If every plot is taken, ask staff.
+* Type **`/buildcomp`** for your plot menu: go to your plot, see who builds there and manage your friends.
 * While you stand in your plot, a panel on the right of your screen shows your plot number, who can build there and the time left.
 
 ### 🎨 Creative mode
@@ -24,9 +26,16 @@ When a Build Contest is announced, staff give every builder their own plot. The 
 * The roads and other players' plots can't be built on.
 * Creative mode is for building only.
 
-### 🤝 Helpers
+### 🤝 Friends
 
-Friends can be added to your plot as helpers, but only the plot owner earns the prize.
+The plot owner can add up to **2 friends** to build with them. Only the plot owner earns the prize.
+
+| Command | What it does |
+| --- | --- |
+| `/buildcomp` | Open your plot menu. Add friends from the list of online players, or click a friend's head to remove them. |
+| `/buildcomp home` | Go to your plot while the contest is open. |
+| `/buildcomp trust <player>` | Add a friend to your plot (owner only). |
+| `/buildcomp untrust <player>` | Remove a friend from your plot (owner only). |
 
 ### 📜 Rules
 

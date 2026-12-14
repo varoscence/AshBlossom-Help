@@ -229,10 +229,6 @@ A pasted gradient looks like this:
 * Bold (`&l`) and italic (`&o`) are kept. Other codes are refused.
 * You can use single spaces between words. They count toward the 15 characters.
 
-{% hint style="info" %}
-2 and 3 color gradients, pasted gradients and spaces in tags arrive with the next server update. Until then, use one color.
-{% endhint %}
-
 #### ⚒️ Professions
 
 The Mayor and Co-Mayors can give each member one profession. Each profession can be held by one member per town.

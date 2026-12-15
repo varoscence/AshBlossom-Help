@@ -89,6 +89,8 @@ I’m super open to meeting new people and absolutely love the community surroun
 * Minecraft name: bluxbxll
 * Animal: frog
 
+Hey! I'm Beth, one of your friendly Helpers! You'll probably find me wandering around the server, lending a helping hand or spending time in my little town, Pearlwood! 🌷 Whether you need help with something, have a question or just fancy a chat, feel free to come say hello! I love being part of this community and hope to make everyone's time here as welcoming and enjoyable as possible. See you around! 🌸
+
 ### Liza
 
 * Minecraft name: Liza21

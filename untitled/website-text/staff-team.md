@@ -95,3 +95,9 @@ Hey! I'm Beth, one of your friendly Helpers! You'll probably find me wandering a
 
 * Minecraft name: Liza21
 * Animal: cow
+
+Moo moo .. hi there! It’s lovely to see you ^^
+
+Building?? YES! I love to build and use my creativity, which is what I do most - when I’m not building, I love to hang out with the amazing Ashblossom community and being a proud mayor of the wonderful town Veloria ❤️ aand building crazy events? Who knows-
+
+I don’t bite o.O So never hesitate to ask me for help ^^

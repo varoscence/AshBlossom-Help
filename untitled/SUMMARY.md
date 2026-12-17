@@ -31,6 +31,7 @@
   * [⚔️ PVP Duel](social-systems/pvp-duel/README.md)
     * [⚔️ PVE Challenge ☠](social-systems/pvp-duel/pve-challenge.md)
   * [❄️ Spleef](events/spleef.md)
+  * [⛄ SnowBrawl](events/snowbrawl.md)
   * [🟥 Four Corners](events/four-corners.md)
   * [👑 King of the Hill](events/king-of-the-hill.md)
   * [🏁 AshKart Races](events/ashkart.md)

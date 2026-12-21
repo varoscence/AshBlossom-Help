@@ -740,6 +740,16 @@ All relics — weapons, armor, and tools alike — are grouped here by the crate
 | Soul Splitter    | Axe     | Sharpness VII, Fortune III, Silk Touch, Efficiency VI, Unbreaking III, Mending | 150–350 Diamonds |
 | Nightmare's Edge | Sword   | Sharpness VII, Looting III, Unbreaking III, Mending                            | 150–350 Diamonds |
 
+#### Seasonal Relics — The First Frost (Winter 2026)
+
+| Item        | Type    | Key Enchantments                                                                            | Price Range      |
+| ----------- | ------- | ------------------------------------------------------------------------------------------- | ---------------- |
+| Candy Cane  | Pickaxe | Fortune IV, Efficiency V, Unbreaking IV, Mending                                            | 280–600 Diamonds |
+| Ice Skates  | Boots   | Protection VI, Feather Falling IV, Frost Walker III, Soul Speed III, Unbreaking IV, Mending | 150–320 Diamonds |
+| Tundra Bow  | Bow     | Power V, Flame, Infinity, Unbreaking III, Mending                                           | 130–260 Diamonds |
+| Cabin Axe   | Axe     | Sharpness VI, Fortune IV, Efficiency VI, Unbreaking III, Mending                            | 120–250 Diamonds |
+| Plow Shovel | Shovel  | Fortune IV, Efficiency VI, Unbreaking IV, Mending                                           | 80–180 Diamonds  |
+
 ***
 
 ### 🐴 Mount & Pet Shop

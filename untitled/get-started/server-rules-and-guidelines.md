@@ -12,7 +12,7 @@ _Welcome to AshBlossom! To keep our "Never Reset World" enjoyable for everyone, 
 
 ### ⚔️ Minecraft SMP Rules
 
-❀ No Griefing or Stealing: Damaging builds or taking items is strictly prohibited—even if the land is unclaimed. Respect the grind! ⚒️ ❀ Fair Play: No hacking, X-raying (including packs), fly-hacks, or auto-clickers. Using exploits or "loopholes" is a bannable offense. ❀ PVP Ethics: Both players must have PVP toggled ON to fight.
+❀ No Griefing or Stealing: Damaging builds or taking items is strictly prohibited—even if the land is unclaimed. Respect the grind! ⚒️ ❀ Fair Play: No hacking, X-raying (including packs), fly-hacks, or auto-clickers. Using exploits or "loopholes" is a bannable offense. ❀ PVP Ethics: Both players must have PVP toggled ON to fight. ❀ No Selling Player Heads: Selling player heads is not allowed on the server. 🚫
 
 **To keep the server smooth and lag-free, Stasis Chambers and Chunk Loaders are disabled.**
 

@@ -37,6 +37,7 @@ To keep the market thriving and lag-free, all merchants must follow these guidel
 
 * Stay Active: Shops must be restocked at least once per month to remain open.
 * No Auto-Farms: Automatic farms are strictly prohibited inside or beneath your shop.
+* No Player Heads for Sale: Selling player heads is not allowed on the server.
 * Performance: Display limits (frames/armor stands) may apply to ensure a smooth experience for all visitors.
 
 ***
